@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeamConnect - Professional Communication</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h1><i class="fas fa-users"></i> TeamConnect</h1>
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            
+            <div class="user-profile">
+                <img src="https://via.placeholder.com/50" alt="User" class="user-avatar">
+                <span class="user-name">John Doe</span>
+                <span class="user-status online"></span>
+            </div>
+            
+            <div class="search-box">
+                <input type="text" placeholder="Search...">
+                <i class="fas fa-search"></i>
+            </div>
+            
+            <div class="nav-menu">
+                <ul>
+                    <li class="active"><a href="#"><i class="fas fa-comment-alt"></i> Chats</a></li>
+                    <li><a href="#"><i class="fas fa-phone-alt"></i> Calls</a></li>
+                    <li><a href="#"><i class="fas fa-users"></i> Teams</a></li>
+                    <li><a href="#"><i class="fas fa-calendar-alt"></i> Meetings</a></li>
+                    <li><a href="#"><i class="fas fa-file-alt"></i> Files</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                </ul>
+            </div>
+            
+            <div class="teams-list">
+                <h3>Your Teams</h3>
+                <ul>
+                    <li>
+                        <i class="fas fa-circle" style="color: #4CAF50;"></i>
+                        <span>Marketing</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-circle" style="color: #2196F3;"></i>
+                        <span>Development</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-circle" style="color: #FF9800;"></i>
+                        <span>Sales</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Channels/Contacts -->
+        <div class="channels-panel">
+            <div class="channels-header">
+                <h2>Chats</h2>
+                <button class="new-chat-btn" id="newChatBtn">
+                    <i class="fas fa-plus"></i> New Chat
+                </button>
+            </div>
+            
+            <div class="channels-list">
+                <div class="channel active">
+                    <img src="https://via.placeholder.com/40" alt="User" class="channel-avatar">
+                    <div class="channel-info">
+                        <h3>Marketing Team</h3>
+                        <p>Sarah: Let's discuss the new campaign...</p>
+                    </div>
+                    <span class="channel-time">10:30 AM</span>
+                    <span class="unread-count">3</span>
+                </div>
+                
+                <div class="channel">
+                    <img src="https://via.placeholder.com/40" alt="User" class="channel-avatar">
+                    <div class="channel-info">
+                        <h3>Development Team</h3>
+                        <p>Mike: The new feature is ready for...</p>
+                    </div>
+                    <span class="channel-time">Yesterday</span>
+                </div>
+                
+                <div class="channel">
+                    <img src="https://via.placeholder.com/40" alt="User" class="channel-avatar">
+                    <div class="channel-info">
+                        <h3>Alex Johnson</h3>
+                        <p>About the project deadline...</p>
+                    </div>
+                    <span class="channel-time">Monday</span>
+                </div>
+                
+                <div class="channel">
+                    <img src="https://via.placeholder.com/40" alt="User" class="channel-avatar">
+                    <div class="channel-info">
+                        <h3>Sales Team</h3>
+                        <p>Monthly targets achieved!</p>
+                    </div>
+                    <span class="channel-time">Jul 12</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Chat Area -->
+        <div class="chat-area">
+            <div class="chat-header">
+                <div class="chat-info">
+                    <img src="https://via.placeholder.com/40" alt="User" class="chat-avatar">
+                    <div>
+                        <h3>Marketing Team</h3>
+                        <p>Sarah, Mike, Alex, You</p>
+                    </div>
+                </div>
+                <div class="chat-actions">
+                    <button class="action-btn" title="Video Call">
+                        <i class="fas fa-video"></i>
+                    </button>
+                    <button class="action-btn" title="Voice Call">
+                        <i class="fas fa-phone-alt"></i>
+                    </button>
+                    <button class="action-btn" title="Screen Share">
+                        <i class="fas fa-desktop"></i>
+                    </button>
+                    <button class="action-btn" title="More Options">
+                        <i class="fas fa-ellipsis-v"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="messages-container" id="messagesContainer">
+                <div class="message-date">Today</div>
+                
+                <div class="message received">
+                    <img src="https://via.placeholder.com/40" alt="User" class="message-avatar">
+                    <div class="message-content">
+                        <div class="message-info">
+                            <span class="message-sender">Sarah Johnson</span>
+                            <span class="message-time">10:15 AM</span>
+                        </div>
+                        <p>Hi team! Let's discuss the new marketing campaign for Q4.</p>
+                    </div>
+                </div>
+                
+                <div class="message received">
+                    <img src="https://via.placeholder.com/40" alt="User" class="message-avatar">
+                    <div class="message-content">
+                        <div class="message-info">
+                            <span class="message-sender">Mike Chen</span>
+                            <span class="message-time">10:18 AM</span>
+                        </div>
+                        <p>I've prepared some initial designs. Should we schedule a meeting to review?</p>
+                        <div class="message-attachment">
+                            <i class="fas fa-file-image"></i>
+                            <span>campaign_designs.pdf</span>
+                            <span>2.4 MB</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="message sent">
+                    <div class="message-content">
+                        <div class="message-info">
+                            <span class="message-sender">You</span>
+                            <span class="message-time">10:25 AM</span>
+                        </div>
+                        <p>Thanks Mike! The designs look great. Let's schedule a meeting for tomorrow at 2 PM.</p>
+                    </div>
+                </div>
+                
+                <div class="message sent">
+                    <div class="message-content">
+                        <div class="message-info">
+                            <span class="message-sender">You</span>
+                            <span class="message-time">10:26 AM</span>
+                        </div>
+                        <p>Sarah, can you prepare the budget estimates?</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="message-input-area">
+                <div class="input-actions">
+                    <button class="input-action-btn" title="Attach File">
+                        <i class="fas fa-paperclip"></i>
+                    </button>
+                    <button class="input-action-btn" title="Emoji">
+                        <i class="far fa-smile"></i>
+                    </button>
+                    <button class="input-action-btn" title="Format">
+                        <i class="fas fa-font"></i>
+                    </button>
+                </div>
+                <div class="message-input-wrapper">
+                    <input type="text" placeholder="Type a message..." id="messageInput">
+                    <button class="send-btn" id="sendMessageBtn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Meeting Panel (Hidden by default) -->
+        <div class="meeting-panel" id="meetingPanel">
+            <div class="meeting-header">
+                <h3>Meeting Controls</h3>
+                <button class="close-meeting-btn" id="closeMeetingBtn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="video-container">
+                <div class="participant-video">
+                    <video id="localVideo" autoplay muted></video>
+                    <div class="participant-info">
+                        <span>You</span>
+                    </div>
+                </div>
+                
+                <div class="participant-video">
+                    <video id="remoteVideo" autoplay></video>
+                    <div class="participant-info">
+                        <span>Sarah Johnson</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="meeting-controls">
+                <button class="control-btn" id="toggleMic">
+                    <i class="fas fa-microphone"></i>
+                </button>
+                <button class="control-btn" id="toggleVideo">
+                    <i class="fas fa-video"></i>
+                </button>
+                <button class="control-btn" id="toggleScreenShare">
+                    <i class="fas fa-desktop"></i>
+                </button>
+                <button class="control-btn end-call" id="endCall">
+                    <i class="fas fa-phone-slash"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- New Chat Modal -->
+    <div class="modal" id="newChatModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>New Chat</h3>
+                <button class="close-modal" id="closeNewChatModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="search-contacts">
+                    <input type="text" placeholder="Search contacts or teams...">
+                </div>
+                <div class="contacts-list">
+                    <div class="contact">
+                        <img src="https://via.placeholder.com/40" alt="User">
+                        <span>Sarah Johnson</span>
+                        <button class="start-chat-btn">Chat</button>
+                    </div>
+                    <div class="contact">
+                        <img src="https://via.placeholder.com/40" alt="User">
+                        <span>Mike Chen</span>
+                        <button class="start-chat-btn">Chat</button>
+                    </div>
+                    <div class="contact">
+                        <img src="https://via.placeholder.com/40" alt="User">
+                        <span>Alex Johnson</span>
+                        <button class="start-chat-btn">Chat</button>
+                    </div>
+                    <div class="contact">
+                        <img src="https://via.placeholder.com/40" alt="User">
+                        <span>Development Team</span>
+                        <button class="start-chat-btn">Chat</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
